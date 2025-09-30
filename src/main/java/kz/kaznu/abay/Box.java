@@ -12,25 +12,11 @@ public class Box {
         private String item;
 
         // Создаем сеттеры для всех характеристик
-        public void setLength(int length){
-            this.length = length;
-        }
-
-        public void setWidth(int width){
-            this.width = width;
-        }
-
-        public void setHeight(int height){
-            this.height = height;
-        }
 
         public void setColour(String colour){
             this.colour = colour;
         }
 
-        public void setItem(String item){
-            this.item = item;
-        }
 
         // Создаем конструктор для коробки
         public Box(int length, int width, int height, String colour) {

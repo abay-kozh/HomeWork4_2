@@ -1,6 +1,6 @@
 package kz.kaznu.abay;
 
-public class HomeWork4 {
+public class MainApplication {
     public static void main(String[] args){
         User Andrew = new User("Muratich", "Andrew", "Evegeniev", 2001, "Andrw@gmail.com");
         Andrew.show();
@@ -25,9 +25,12 @@ public class HomeWork4 {
         Box box1 = new Box(5, 6,7, "красный");
         box1.openBox("открыть");
         box1.put("Фонарик");
+        box1.paint("Фиолетовый");
         box1.info();
 
         box1.out();
+        box1.closeBox("закрыть");
+        
         box1.info();
     }
 }
